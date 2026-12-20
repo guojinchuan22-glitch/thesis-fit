@@ -1,0 +1,200 @@
+{
+  "version": "0.1.0",
+  "mode": "journal",
+  "audit": false,
+  "original": "甲刊投稿稿.docx",
+  "template": "乙刊模板.docx",
+  "rows": [
+    {
+      "n": 1,
+      "sample": "图书馆自习区座位标记与实际使用的差异",
+      "kind": "篇名",
+      "style": "论文题目",
+      "changes": [
+        "对齐　靠左 → 居中",
+        "段距和行距　行距 1.15 倍 → 行距 1.5 倍",
+        "字体　楷体 / Times New Roman → 黑体 / Times New Roman",
+        "字号　15 磅 → 18 磅",
+        "字重　常规 → 加粗"
+      ],
+      "review": [],
+      "example": 1
+    },
+    {
+      "n": 2,
+      "sample": "自习室观察组",
+      "kind": "作者",
+      "style": "作者",
+      "changes": [
+        "对齐　靠左 → 居中",
+        "段距和行距　行距 1.15 倍 → 行距 1.5 倍",
+        "字体　楷体 / Times New Roman → 黑体 / Times New Roman"
+      ],
+      "review": [],
+      "example": 2
+    },
+    {
+      "n": 3,
+      "sample": "摘要　为区分物品占座与读者在座，连续三次记录图书馆窗边十二个座位的使用情况。若把仅放物品的座位也…",
+      "kind": "摘要",
+      "style": "摘要正文",
+      "changes": [
+        "段距和行距　行距 1.15 倍 → 行距 1.5 倍",
+        "字体　楷体 / Times New Roman → 宋体 / Times New Roman",
+        "字号　12 磅 → 10.5 磅"
+      ],
+      "review": [],
+      "example": 3
+    },
+    {
+      "n": 4,
+      "sample": "关键词　图书馆；自习座位；观察记录",
+      "kind": "关键词",
+      "style": "关键词",
+      "changes": [
+        "段距和行距　行距 1.15 倍 → 行距 1.5 倍",
+        "字体　楷体 / Times New Roman → 宋体 / Times New Roman",
+        "字号　12 磅 → 10.5 磅"
+      ],
+      "review": [],
+      "example": 4
+    },
+    {
+      "n": 5,
+      "sample": "1　观察方法",
+      "kind": "一级标题",
+      "style": "标题 1 样例",
+      "changes": [
+        "对齐　居中 → 靠左",
+        "段距和行距　行距 1.15 倍 → 行距 1.5 倍",
+        "字体　楷体 / Times New Roman → 黑体 / Times New Roman",
+        "字号　12 磅 → 14 磅",
+        "字重　常规 → 加粗"
+      ],
+      "review": [],
+      "example": 5
+    },
+    {
+      "n": 6,
+      "sample": "参照座位状态记录手册[1]，将观察对象划分为读者在座、仅放物品和空座三种状态。观察时间为中午十二…",
+      "kind": "正文",
+      "style": "正文文本",
+      "changes": [
+        "段距和行距　行距 1.15 倍 → 行距 1.5 倍",
+        "缩进　首行 0 磅 → 首行 24 磅",
+        "字体　楷体 / Times New Roman → 宋体 / Times New Roman",
+        "字号　11 磅 → 12 磅"
+      ],
+      "review": [],
+      "example": 6
+    },
+    {
+      "n": 7,
+      "sample": "2　观察结果",
+      "kind": "一级标题",
+      "style": "标题 1 样例",
+      "changes": [
+        "对齐　居中 → 靠左",
+        "段距和行距　行距 1.15 倍 → 行距 1.5 倍",
+        "字体　楷体 / Times New Roman → 黑体 / Times New Roman",
+        "字号　12 磅 → 14 磅",
+        "字重　常规 → 加粗"
+      ],
+      "review": [],
+      "example": 5
+    },
+    {
+      "n": 8,
+      "sample": "三次记录中，读者在座的座位数分别为 8、7、9 个。六号座位上一直有书包，但三个时点都没有观察到…",
+      "kind": "正文",
+      "style": "正文文本",
+      "changes": [
+        "段距和行距　行距 1.15 倍 → 行距 1.5 倍",
+        "缩进　首行 0 磅 → 首行 24 磅",
+        "字体　楷体 / Times New Roman → 宋体 / Times New Roman",
+        "字号　11 磅 → 12 磅"
+      ],
+      "review": [],
+      "example": 6
+    },
+    {
+      "n": 9,
+      "sample": "3　讨论",
+      "kind": "一级标题",
+      "style": "标题 1 样例",
+      "changes": [
+        "对齐　居中 → 靠左",
+        "段距和行距　行距 1.15 倍 → 行距 1.5 倍",
+        "字体　楷体 / Times New Roman → 黑体 / Times New Roman",
+        "字号　12 磅 → 14 磅",
+        "字重　常规 → 加粗"
+      ],
+      "review": [],
+      "example": 5
+    },
+    {
+      "n": 10,
+      "sample": "将书包计作读者会高估在座人数。这里的三次观察只能反映午间短时情况，无法据此推断全天座位使用率。",
+      "kind": "正文",
+      "style": "正文文本",
+      "changes": [
+        "段距和行距　行距 1.15 倍 → 行距 1.5 倍",
+        "缩进　首行 0 磅 → 首行 24 磅",
+        "字体　楷体 / Times New Roman → 宋体 / Times New Roman",
+        "字号　11 磅 → 12 磅"
+      ],
+      "review": [],
+      "example": 6
+    },
+    {
+      "n": 11,
+      "sample": "参考文献",
+      "kind": "一级标题",
+      "style": "标题 1 样例",
+      "changes": [
+        "对齐　居中 → 靠左",
+        "段距和行距　行距 1.15 倍 → 行距 1.5 倍",
+        "字体　楷体 / Times New Roman → 黑体 / Times New Roman",
+        "字号　12 磅 → 14 磅",
+        "字重　常规 → 加粗"
+      ],
+      "review": [],
+      "example": 5
+    },
+    {
+      "n": 12,
+      "sample": "[1] 自习室观察组. 座位状态记录手册（虚构示例）[Z]. 2026: 3-4.",
+      "kind": "文献条目",
+      "style": "文献条目",
+      "changes": [
+        "段距和行距　行距 1.15 倍 → 行距 1.5 倍",
+        "字体　楷体 / Times New Roman → 宋体 / Times New Roman",
+        "字号　11 磅 → 10.5 磅"
+      ],
+      "review": [],
+      "example": 12
+    }
+  ],
+  "notes": [
+    "转投前核对作者信息、参考文献体例和匿名审稿要求。页眉页脚保留原稿。",
+    "原稿包含页眉，转投时请特别检查旧刊名。"
+  ],
+  "margins": [
+    "第 1 节左边距　30.0 → 25.0 mm",
+    "第 1 节右边距　30.0 → 25.0 mm",
+    "第 1 节上边距　25.0 → 23.0 mm",
+    "第 1 节下边距　25.0 → 23.0 mm"
+  ],
+  "clear": null,
+  "changed": 12,
+  "review": 0,
+  "characters": 328,
+  "checked": {
+    "characters": 328,
+    "tables": 0,
+    "cells": 0,
+    "parts": 18,
+    "superscripts": 1
+  },
+  "sha256": "731b3546a36765e060bffd57701c7cac7226126c9d9f540555ce3df5fc09e728"
+}
