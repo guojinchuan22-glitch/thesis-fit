@@ -1,0 +1,23 @@
+test_ambiguous_template (__main__.TestFit.test_ambiguous_template) ... ok
+test_audit_color_code (__main__.TestFit.test_audit_color_code) ... ok
+test_audit_no_docx (__main__.TestFit.test_audit_no_docx) ... ok
+test_bad_candidate_not_published (__main__.TestFit.test_bad_candidate_not_published) ... ok
+test_default_color (__main__.TestFit.test_default_color) ... ok
+test_empty_document (__main__.TestFit.test_empty_document) ... ok
+test_escaped_html (__main__.TestFit.test_escaped_html) ... ok
+test_explicit_mapping (__main__.TestFit.test_explicit_mapping) ... ok
+test_field_kept (__main__.TestFit.test_field_kept) ... ok
+test_guard_injections (__main__.TestFit.test_guard_injections) ... ok
+test_journal (__main__.TestFit.test_journal) ... ok
+test_manual_skip (__main__.TestFit.test_manual_skip) ... ok
+test_mismatch_sections (__main__.TestFit.test_mismatch_sections) ... ok
+test_partial_inherited_indent (__main__.TestFit.test_partial_inherited_indent) ... ok
+test_prevent_overwrite (__main__.TestFit.test_prevent_overwrite) ... ok
+test_rerun_same_data (__main__.TestFit.test_rerun_same_data) ... ok
+test_style_ids_and_colors (__main__.TestFit.test_style_ids_and_colors) ... ok
+test_wrong_files_and_options (__main__.TestFit.test_wrong_files_and_options) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 1.703s
+
+OK
