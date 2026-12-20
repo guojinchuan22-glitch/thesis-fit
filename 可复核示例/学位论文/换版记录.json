@@ -1,0 +1,215 @@
+{
+  "version": "0.1.0",
+  "mode": "thesis",
+  "audit": false,
+  "original": "毕业论文.docx",
+  "template": "学校新模板.docx",
+  "rows": [
+    {
+      "n": 1,
+      "sample": "第一章　图书馆占座调查",
+      "kind": "一级标题",
+      "style": "heading 1",
+      "changes": [
+        "对齐　靠左 → 居中",
+        "段前　7 磅 → 11 磅",
+        "段后　4 磅 → 6 磅",
+        "段距和行距　行距 1 倍 → 行距 1.15 倍",
+        "字体　楷体 / Times New Roman → 黑体 / Times New Roman",
+        "字号　14 磅 → 18 磅",
+        "字重　常规 → 加粗"
+      ],
+      "review": [],
+      "example": 1
+    },
+    {
+      "n": 2,
+      "sample": "1.1　观察方法",
+      "kind": "二级标题",
+      "style": "heading 2",
+      "changes": [
+        "对齐　居中 → 靠左",
+        "段前　7 磅 → 8 磅",
+        "段后　4 磅 → 6 磅",
+        "段距和行距　行距 1 倍 → 行距 1.15 倍",
+        "字体　楷体 / Times New Roman → 黑体 / Times New Roman",
+        "字号　12 磅 → 15 磅",
+        "字重　常规 → 加粗"
+      ],
+      "review": [],
+      "example": 2
+    },
+    {
+      "n": 3,
+      "sample": "1.1.1　座位记录",
+      "kind": "三级标题",
+      "style": "heading 3",
+      "changes": [
+        "对齐　居中 → 靠左",
+        "段前　7 磅 → 6 磅",
+        "段后　4 磅 → 6 磅",
+        "段距和行距　行距 1 倍 → 行距 1.15 倍",
+        "字体　楷体 / Times New Roman → 黑体 / Times New Roman",
+        "字重　常规 → 加粗"
+      ],
+      "review": [],
+      "example": 3
+    },
+    {
+      "n": 4,
+      "sample": "每隔十分钟记录一次座位状态[1]。",
+      "kind": "正文",
+      "style": "Normal",
+      "changes": [
+        "对齐　靠左 → 两端对齐",
+        "段距和行距　行距 1 倍 → 行距 1.5 倍",
+        "缩进　首行 0 磅 → 首行 24 磅",
+        "字体　仿宋 / Times New Roman → 宋体 / Times New Roman",
+        "字号　10.5 磅 → 12 磅"
+      ],
+      "review": [],
+      "example": 4
+    },
+    {
+      "n": 5,
+      "sample": "观察员从窗边走到门口，依次记录十二个座位的使用情况。为避免重复计数，每轮均从同一座位开始。",
+      "kind": "正文",
+      "style": "Normal",
+      "changes": [
+        "对齐　靠左 → 两端对齐",
+        "段距和行距　行距 1 倍 → 行距 1.5 倍",
+        "缩进　首行 0 磅 → 首行 24 磅",
+        "字体　仿宋 / Times New Roman → 宋体 / Times New Roman",
+        "字号　10.5 磅 → 12 磅"
+      ],
+      "review": [],
+      "example": 4
+    },
+    {
+      "n": 6,
+      "sample": "1.1.2　判断标准",
+      "kind": "三级标题",
+      "style": "heading 3",
+      "changes": [
+        "对齐　居中 → 靠左",
+        "段前　7 磅 → 6 磅",
+        "段后　4 磅 → 6 磅",
+        "段距和行距　行距 1 倍 → 行距 1.15 倍",
+        "字体　楷体 / Times New Roman → 黑体 / Times New Roman",
+        "字重　常规 → 加粗"
+      ],
+      "review": [],
+      "example": 3
+    },
+    {
+      "n": 7,
+      "sample": "座位上有人，记为在座。只有书包，记为物品占座。座位和桌面均为空，记为空座。",
+      "kind": "正文",
+      "style": "Normal",
+      "changes": [
+        "对齐　靠左 → 两端对齐",
+        "段距和行距　行距 1 倍 → 行距 1.5 倍",
+        "缩进　首行 0 磅 → 首行 24 磅",
+        "字体　仿宋 / Times New Roman → 宋体 / Times New Roman",
+        "字号　10.5 磅 → 12 磅",
+        "清除 1 处手动字色 #D52D21，恢复继承颜色"
+      ],
+      "review": [],
+      "example": 4
+    },
+    {
+      "n": 8,
+      "sample": "第二章　调查结果",
+      "kind": "一级标题",
+      "style": "heading 1",
+      "changes": [
+        "对齐　靠左 → 居中",
+        "段前　7 磅 → 11 磅",
+        "段后　4 磅 → 6 磅",
+        "段距和行距　行距 1 倍 → 行距 1.15 倍",
+        "字体　楷体 / Times New Roman → 黑体 / Times New Roman",
+        "字号　14 磅 → 18 磅",
+        "字重　常规 → 加粗"
+      ],
+      "review": [],
+      "example": 1
+    },
+    {
+      "n": 9,
+      "sample": "2.1　午间座位使用情况",
+      "kind": "三级标题",
+      "style": "heading 3",
+      "changes": [
+        "对齐　居中 → 靠左",
+        "段前　7 磅 → 6 磅",
+        "段后　4 磅 → 6 磅",
+        "段距和行距　行距 1 倍 → 行距 1.15 倍",
+        "字体　楷体 / Times New Roman → 黑体 / Times New Roman",
+        "字重　常规 → 加粗"
+      ],
+      "review": [
+        "标题从 1 级跳到 3 级，请确认层级。",
+        "编号 2.1 与现有 3 级样式可能不符，未自动改层级。"
+      ],
+      "example": 3
+    },
+    {
+      "n": 10,
+      "sample": "午间三轮观察中，六号座位上始终放着同一个书包，未见读者在座。各轮记录如下。",
+      "kind": "正文",
+      "style": "Normal",
+      "changes": [
+        "对齐　靠左 → 两端对齐",
+        "段距和行距　行距 1 倍 → 行距 1.5 倍",
+        "缩进　首行 0 磅 → 首行 24 磅",
+        "字体　仿宋 / Times New Roman → 宋体 / Times New Roman",
+        "字号　10.5 磅 → 12 磅"
+      ],
+      "review": [],
+      "example": 4
+    },
+    {
+      "n": 11,
+      "sample": "参考文献",
+      "kind": "文献标题",
+      "style": "文献标题",
+      "changes": [],
+      "review": [
+        "模板缺少同类的明确样例，保留原样。"
+      ],
+      "example": null
+    },
+    {
+      "n": 12,
+      "sample": "[1] 自习室观察组. 座位状态记录手册（虚构示例）[Z]. 2026: 3-4.",
+      "kind": "文献条目",
+      "style": "文献条目",
+      "changes": [],
+      "review": [
+        "模板缺少同类的明确样例，保留原样。"
+      ],
+      "example": null
+    }
+  ],
+  "notes": [
+    "未检出自动目录域。完整学位论文请核对目录，节选可忽略。"
+  ],
+  "margins": [
+    "第 1 节左边距　20.0 → 30.0 mm",
+    "第 1 节右边距　20.0 → 25.0 mm",
+    "第 1 节上边距　20.0 → 27.0 mm",
+    "第 1 节下边距　20.0 → 25.0 mm"
+  ],
+  "clear": "D52D21",
+  "changed": 10,
+  "review": 3,
+  "characters": 283,
+  "checked": {
+    "characters": 283,
+    "tables": 1,
+    "cells": 16,
+    "parts": 18,
+    "superscripts": 1
+  },
+  "sha256": "37a5644686d8bd0fbf76c025ab7c5ac7d46043f95b5384fda90cf452e010dad7"
+}

@@ -1,0 +1,55 @@
+{
+  "passed": true,
+  "source_sha256": "70c62b6d43cbba3c5c7b17334856c0b65262f1cd86f5daac463ac2eaa91a94ca",
+  "template_sha256": "ff1a6f36db12a35a25cee1ad9a00c7767dd16b2b59718cc009a27caf15118bac",
+  "copy_sha256": "37a5644686d8bd0fbf76c025ab7c5ac7d46043f95b5384fda90cf452e010dad7",
+  "identical_text_nodes": 32,
+  "characters": 283,
+  "colored_runs_original": [
+    [
+      "只有书包",
+      "D52D21"
+    ],
+    [
+      "时刻",
+      "D52D21"
+    ]
+  ],
+  "colored_runs_copy": [
+    [
+      "时刻",
+      "D52D21"
+    ]
+  ],
+  "same_other_parts": 18,
+  "same_table_cells": 16,
+  "same_superscript_runs": 1,
+  "same_references_paragraphs": [
+    11,
+    12
+  ],
+  "paragraphs_matching_assigned_sample_format": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "retained_heading_issue": "2.1 按原 Heading3 匹配三级标题，需人工核对。",
+  "remaining_review": [
+    9,
+    11,
+    12
+  ],
+  "matched_margins": [
+    "left",
+    "right",
+    "top",
+    "bottom"
+  ]
+}
