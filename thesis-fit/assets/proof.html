@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>换版校样 · ThesisFit</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eef2f3;color:#142f39;font:16px/1.58 'Microsoft YaHei',sans-serif;--teal:#006c64;--clay:#a43b16;--line:#dbe4e6}
+main{width:min(1060px,100%);margin:28px auto 52px;background:#fff;box-shadow:0 9px 30px #2744550b;border-radius:8px;overflow:clip}
+header{background:#103841;color:white;padding:25px 5% 32px;position:relative}
+.brand,nav,.bar,.intro,.tools{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.brand{font:750 24px/1.2 Arial,sans-serif;letter-spacing:-.8px}
+.brand svg{width:35px;height:36px}
+header .bar{justify-content:space-between}
+button,input{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
+button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #29afbf;outline-offset:3px}
+#print{font-size:14px;color:#d8f1ef;border-bottom:1px solid #79abab;padding:2px}
+h1{font-size:clamp(29px,4vw,42px);line-height:1.3;margin:26px 0 9px;letter-spacing:-1px}
+#path{color:#c5dddf;font-size:16px;overflow-wrap:anywhere}#path span{display:inline-block;color:#7fe0c7;margin:0 10px}
+#receipt{margin:0 5%;padding:24px 0 21px;display:grid;grid-template-columns:1fr 1fr 1.7fr;gap:18px}
+.num{display:block;font:700 38px/1.25 Arial,sans-serif;font-variant-numeric:tabular-nums}
+.stat{border-right:1px solid var(--line)}
+.stat:nth-child(2) .num{color:var(--clay)}
+#receipt p{margin:2px 0 0;color:#49616b;font-size:15px}
+#verified{align-self:center;color:var(--teal);line-height:1.4;font-size:20px}
+section,footer{margin:0 5%}
+#alerts{padding:14px 20px;background:#fff3e6;color:#813011;border-left:4px solid #c45c22;margin-bottom:15px;border-radius:0 5px 5px 0}
+#alerts:empty{display:none}.warning{margin:4px 0}.warning b{margin-right:9px}
+#paper{color:#355460;font-size:15px;padding:12px 0 20px}
+#paper summary{cursor:pointer;font-weight:bold}
+#paper ul{margin:6px 0;padding-left:24px}
+.tools{justify-content:space-between;background:#fff;padding:14px 5%;border-block:1px solid var(--line);position:sticky;top:0;z-index:5}
+nav{gap:4px}nav button{padding:7px 14px;border-radius:5px;font-weight:700;font-size:15px;color:#516875}
+nav [aria-pressed=true]{background:#006c64;color:white}
+input{cursor:text;border:1px solid #b2c5ca;border-radius:5px;padding:7px 14px;font-size:15px;width:246px;max-width:100%}
+#count{font-size:14px;color:#617480;padding:16px 0 12px}
+article{display:grid;grid-template-columns:120px 1fr;gap:5px 16px;padding:20px 0;border-bottom:1px solid var(--line);break-inside:avoid}
+aside{color:#61737a;font-size:14px;line-height:1.65}
+aside b{display:block;font-size:17px;color:#123942}
+article summary{cursor:pointer;list-style:none;font-weight:600;font-size:18px;position:relative;line-height:1.64;padding-right:28px;overflow-wrap:anywhere}
+article summary::after{content:'＋';position:absolute;right:1px;color:var(--teal)}
+article details[open] summary::after{content:'−'}
+details{min-width:0}
+small{display:block;font-size:13px;color:#607981;margin:7px 0 3px;overflow-wrap:anywhere}
+.change{padding:2px 0;color:#24515a;font-size:15px;overflow-wrap:anywhere}
+mark{color:#00594e;background:#dcf5e9;padding:1px 4px;border-radius:3px}
+.flag{color:var(--clay);font-size:15px;font-weight:600;margin:3px 0 0}
+.ok{color:#547174;font-size:14px}
+footer{font-size:14px;color:#49616b;padding:27px 0 33px}
+footer b{color:#15383d}footer p{margin:5px 0}code{font-size:12px;overflow-wrap:anywhere}
+@media(max-width:740px){
+main{margin:0;border-radius:0}header{padding:20px 5% 22px}.brand{font-size:21px}
+#receipt{grid-template-columns:1fr 1fr;gap:10px;padding:17px 0}.num{font-size:32px}
+#verified{grid-column:1/-1;font-size:17px;margin-top:5px}.stat:nth-child(2){border:none}
+#receipt p,#path,#alerts{font-size:14px}#path span{margin:0 4px}.tools{gap:8px;padding:9px 5%}
+nav{width:100%;justify-content:space-between}nav button{padding:6px 8px;font-size:14px}input{width:100%;font-size:16px}
+article{display:block;padding:16px 0}aside b{display:inline;margin-right:8px;font-size:15px}
+article summary{font-size:16px;margin-top:6px}.change{font-size:14px}#alerts{padding:10px}
+}
+@media print{main{margin:0;box-shadow:none;width:100%}body{background:white}header{background:none;color:#103841;padding-block:0}#path{color:#103841}#print,.tools,#count,article summary::after{display:none}#receipt{display:flex;justify-content:space-between}.stat{border:none}article{padding:8px 0}article summary{font-size:16px}}
+</style></head>
+<body><main>
+<header><div class="bar"><div class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 5h19v5H11v23H6Z" fill="#81ead2"/><path d="M15 13h20v22H15Z" fill="white"/><path d="M19 20h12M19 25h7M19 30h10" stroke="#11444c" stroke-width="2.5"/></svg>ThesisFit</div><button id="print">打印全部记录</button></div>
+<h1 id="title"></h1><div id="path"></div></header>
+<div id="receipt"><div class="stat"><strong id="done" class="num"></strong><p id="action"></p></div>
+<div class="stat"><strong id="hold" class="num"></strong><p>段需人工确认</p></div><div id="verified"></div></div>
+<section id="alerts"></section><section><details id="paper"><summary></summary><ul></ul></details></section>
+<div class="tools"><nav aria-label="按段落筛选"><button data-tab="all">全部</button><button data-tab="changes">有改动</button><button data-tab="review">待确认</button><button data-tab="still">未改</button></nav>
+<input id="query" type="search" placeholder="搜原句、段号或格式" aria-label="查找段落"></div>
+<section><div id="count" aria-live="polite"></div><div id="rows"></div></section>
+<footer><b>核对范围</b><p id="scope"></p>
+<p>只处理能匹配的顶层段落和可对应的页边距。段号按正文 XML 顺序计，包含空段，不计表格内段落。改动段也可能需要确认。搜索仅覆盖报告中的摘录与字段。</p>
+<p>检查封面、分页、页码、图表、公式和文献体例。请在 Word 或 WPS 中复核，更新自动域后再确认页码。报告含原文片段，请妥善保管。</p>
+<code id="hash"></code></footer>
+</main>
+<script>
+const data=/*DATA*/;
+const $=s=>document.querySelector(s);
+function add(parent,tag,str='',cls=''){const el=document.createElement(tag);el.textContent=str;el.className=cls;parent.append(el);return el}
+$('#title').textContent=(data.mode==='thesis'?'学位论文':'期刊稿件')+(data.audit?' · 换版预检':' · 换版校样');
+add($('#path'),'b',data.original);add($('#path'),'span','→');add($('#path'),'b',data.template);
+$('#done').textContent=data.changed;$('#hold').textContent=data.review;$('#action').textContent=data.audit?'段拟调整':'段已调整';
+if(data.audit){add($('#verified'),'b','仅预检，未生成副本');add($('#verified'),'p','以下改动为预估结果。');$('[data-tab=changes]').textContent='拟改动'}
+else{add($('#verified'),'b',data.checked.characters.toLocaleString('zh-CN')+' 个字符核对一致');add($('#verified'),'p',data.checked.tables+' 张表格 · '+data.checked.cells+' 个单元格 · '+data.checked.superscripts+' 处上标');$('#hash').textContent='副本 SHA-256  '+data.sha256}
+$('#scope').textContent=data.audit?'未输出副本，未做保存后校验。':'回读副本，核对主文档文字节点及受保护结构，另有 '+data.checked.parts+' 个包内文件与原稿逐字节相同。再次套用规则未检出新增改动。未验证引文真伪或学校、期刊合规性。';
+for(const note of data.notes)add($('#alerts'),'div',note,'warning');
+$('#paper summary').textContent=data.margins.length?'页面设置 · '+data.margins.length+' 处页边距'+(data.audit?'拟调整':'已调整'):'保留原页面设置';
+for(const line of data.margins)add($('#paper ul'),'li',line);
+let tab='all',limit=60;
+function draw(print=false){
+ const q=$('#query').value.trim().toLowerCase();
+ const arr=data.rows.filter(x=>print||((tab==='all'||(tab==='still'?!x.changes.length:x[tab].length))&&
+  [x.sample,x.n,x.style,x.kind,...x.changes,...x.review].join(' ').toLowerCase().includes(q)));
+ document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.tab===tab)));
+ $('#count').textContent=arr.length?'匹配 '+arr.length+' 段，共 '+data.rows.length+' 个非空段落。点击原句可收起或展开。':'未找到符合条件的段落。';
+ const list=$('#rows');list.replaceChildren();
+ for(const r of arr.slice(0,print?arr.length:limit)){
+  const a=add(list,'article'), l=add(a,'aside');add(l,'b',r.kind);add(l,'span','第 '+r.n+' 段');
+  const d=add(a,'details');d.open=true;add(d,'summary',r.sample);
+  add(d,'small','原样式 '+r.style+(r.example?'　参照模板第 '+r.example+' 段':''));
+  for(const c of r.changes){const v=add(d,'div','','change'),parts=c.replace('段距和行距　行距','行距').split(' → ');v.textContent=parts[0];if(parts[1]){v.append(' → ');add(v,'mark',parts[1])}}
+  if(!r.changes.length)add(d,'div','未作调整','ok');
+  for(const w of r.review)add(d,'div','待确认　'+w,'flag');
+ }
+ if(!print&&arr.length>limit){const more=add(list,'button','继续显示更多段落');more.onclick=()=>{limit+=60;draw()}}
+}
+$('nav').onclick=e=>{if(e.target.dataset.tab){tab=e.target.dataset.tab;limit=60;draw()}};
+$('#query').oninput=()=>{limit=60;draw()};$('#print').onclick=()=>window.print();
+const pp=$('#paper');let expanded;
+window.onbeforeprint=()=>{expanded=pp.open;pp.open=true;draw(true)};
+window.onafterprint=()=>{pp.open=expanded;draw()};
+draw()
+</script></body></html>
